@@ -1,7 +1,7 @@
 (() => {
   const BUILD = '20261023-gestion2';
   const KEY = 'evidyRuntimeBuild';
-  window.EVIDY = Object.freeze({ apiBase: 'https://evidy.169-58-138-232.sslip.io', build: BUILD });
+  window.EVIDY = Object.freeze({ apiBase: 'https://evidy.84-8-134-172.sslip.io', build: BUILD });
   try {
     const previous = localStorage.getItem(KEY);
     if (previous !== BUILD) {
